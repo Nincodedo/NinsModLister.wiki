@@ -1,4 +1,3 @@
-# Configurations
 ## Blacklist
 The blacklist is a list of mods or mod IDs that you don't want to show up anywhere in your mod list. The list can be full names or partial matches.
 ##Category Groups
