@@ -8,3 +8,5 @@ Here you can define what order you want your categories to show up in. Just list
 Simple, the name of the output file.
 ##General Category Title
 The name of the catch all category.
+##Overrides
+Overrides let you display a mod name, version, or author list other than what's provided by the mcmod.info file. The syntax for this is ModID:OverrideType:OverrideText. ModID is just the mod id of the mod you are overriding. OverrideType is the field you are trying to override. There are three fields available for override, "name", "version" and "authorlist". OverrideText is the text that you will see instead of what the mod provides.
